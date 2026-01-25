@@ -3,9 +3,7 @@ const sampleCustomer = {
   name: "Alexandra Della",
   surname: "Della",
   avatar:
-    "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder",
-  email: "alex.della@outlook.com",
-  phone: "+01 (375) 5896 3214",
+    "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=80&auto=format&fit=crop",
   location: "California, United States",
   company: "Theme Ocean",
   dob: "26 May, 2000",

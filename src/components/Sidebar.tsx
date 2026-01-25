@@ -20,6 +20,7 @@ export default function Sidebar() {
           }
         >
           <span className="hidden md:inline">Dashboards</span>
+         
         </NavLink>
         {/* add more nav items as needed */}
       </nav>

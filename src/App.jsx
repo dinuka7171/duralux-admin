@@ -6,6 +6,8 @@ import Products from './pages/Products'
 import Settings from './pages/Settings'
 import Sidebar from './components/Sidebar'
 import Topbar from './components/Topbar'
+import CustomerView from './pages/CustomerView'
+
 
 export default function App() {
   return (
@@ -19,6 +21,7 @@ export default function App() {
             <Route path="/users" element={<Users/>} />
             <Route path="/products" element={<Products/>} />
             <Route path="/settings" element={<Settings/>} />
+            <Route path="/customers/:id" element={<CustomerView/>} />
           </Routes>
         </main>
       </div>

@@ -1,4 +1,5 @@
 import React from 'react'
+import Projects from './pages/Projects';jsx
 import ProjectsTable from '../components/ProjectsTable'
 
 export default function Projects() {
