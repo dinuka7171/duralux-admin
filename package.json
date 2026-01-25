@@ -4,6 +4,7 @@
   "private": true,
   "description": "React + Vite admin dashboard with Tailwind, routing, charts and mock API (json-server).",
   "scripts": {
+    "dev": "vite",
     "start": "vite",
     "build": "vite build",
     "preview": "vite preview --port 5174",
